@@ -1,0 +1,143 @@
+# Site
+repository: sproogen/resume-theme
+favicon: images/favicon.ico
+
+# Content configuration version
+version: 2
+
+# Personal info
+name: Yuqing Lin
+title: Software Engineer
+email: linyuqing97@gmail.com
+website: 
+
+# Dark Mode (true/false/never)
+darkmode: false
+
+# Social links
+twitter_username: facespics
+github_username:  sproogen
+# stackoverflow_username: "00000001"
+# dribbble_username: jekyll
+# facebook_username: jekyll
+# flickr_username: jekyll
+instagram_username: 
+linkedin_username: yuqinglin97
+# xing_username: jekyll
+# pinterest_username: jekyll
+youtube_username: globalmtb
+# googleplus_username: +jekyll
+# orcid_username: 0000-0000-0000-0000
+
+# Additional icon links
+additional_links:
+- title: itsgoingto.be
+  icon: fas fa-globe
+  url: https://www.itsgoingto.be
+# - title: another link
+#   icon: font awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&m=free)
+#   url: Link url (eg. https://google.com)
+
+# Google Analytics and Tag Manager
+# Using more than one of these may cause issues with reporting
+# gtm: "GTM-0000000"
+# gtag: "UA-00000000-0"
+# google_analytics: "UA-00000000-0"
+
+# About Section
+# about_title: About Me
+about_profile_image: images/profile.jpg
+about_content: | # this will include new lines to allow paragraphs
+  Hi, my name is Yuqing Lin and I'm a Software Engineer with a deep expertise in C++, Python, and cloud technologies. I have a proven track record of developing innovative software solutions for automotive telematics platforms, ADAS systems, and backend web applications.
+
+  I am most skilled in: <mark>C++</mark>, <mark>Python</mark>, <mark>Cloud & DevOps</mark>, and <mark>Networking & gRPC</mark>.
+
+content:
+  - title: Work Experience # Title for the section
+    layout: list # Type of content section (list/text)
+    content:
+      - layout: left
+        title: General Motors
+        sub_title: Software Engineer - Telematics Platform Services
+        caption: August 2023 – Present
+        description: | # this will include new lines to allow paragraphs
+          Engineer core components for the C++ based next-gen connectivity and telematics platform for GM's vehicles.
+          - Design and developing on vehicle Wi-Fi management service, enabling Wi-Fi functionalities for customers and enterprise partners.
+          - Developed connectivity management services to handle all internal and external network requests, ensuring reliable network access and implementing robust retry-handling for downstream services.
+          - Designed and implemented services to monitor cellular modem status, broadcasting network and cell information to other vehicle services.
+          - Established CI/CD automation for multi-layer integration tests, enhanced code quality and development speed.
+
+      - layout: left
+        title: General Motors
+        sub_title: Software Engineer - ADAS Mapping Tools
+        caption: February 2023 – July 2023
+        description: |
+          - Developed mapping application and integral to the GM Super Cruise driving assist system for 2024 model car.
+          - Refactored and enhanced the CANoe-based automotive simulation and testing framework.
+          - Implemented a suite of features for automated release testing, significantly improving testing efficiency and coverage.
+
+      - layout: left
+        title: General Motors
+        sub_title: Software Engineer - Telematics Platform Services
+        caption: August 2022 – January 2023
+        description: |
+          - Contributed to the C++ based connectivity and telematics platform for GM vehicles model year 24.
+          - Enhanced OnStar emergency and non-emergency call flow and enabled packet data connections while in call.
+          - Enhanced OnStar theft detection and notification process, enabled customized configuration for theft alert.
+
+      - layout: left
+        title: General Motors
+        sub_title: Software Engineer - Backend Web Application
+        caption: June 2021 – July 2022
+        description: |
+          - Contributed to multiple microservices for GM Connected Advisor and Realtime Ecosystem.
+          - Contributed to DevOps automated CI/CD pipeline based on Jenkins, Python and PowerShell script.
+          - Containerized and managed web application components using docker and Kubernetes.
+          - Ensured all code are covered by multi-layered tests using Mockito, Cucumber, Selenium.
+
+      - layout: left
+        title: University at Buffalo, Center for Computational Research
+        sub_title: Software Development Intern
+        caption: May 2020 - August 2020
+        description: |
+          - Developed an automatic Slurm workload manager simulator for high-performance computer based on docker.
+          - Modeled 100 virtual computer nodes in a single physical host with capability of scaling to multiple physical hosts.
+          - Achieved capabilities to simulate 30 days long workload to 1-2 days, improved efficiency of the UBHPC.
+
+  - title: Education # Title for the section
+    layout: list # Type of content section (list/text)
+    content:
+      - layout: left
+        title: University of Illinois Urbana-Champaign
+        caption: August 2023 – Present
+        sub_title: Master of Computer Science
+
+      - layout: left
+        title: Binghamton University, SUNY
+        caption: Graduated December 2020
+        sub_title: Bachelor of Science in Computer Science
+        quote: Watson College of Engineering and Applied Science
+
+  - title: Skills & Certifications
+    layout: text
+    content: | # this will include new lines to allow paragraphs
+      **Language:** C++, Python, Java, Bash  
+      **Cloud & DevOps:** Docker, Jenkins, Azure, AWS  
+      **Tools & Technologies:** Linux, Git, Conan, gRPC, Wire/Mobile Networking, WPA_SUPPLICANT, HOSTAP  
+
+      **Publications:**  
+      - “Developing Accurate Slurm Simulator” Practice and Experience in Advanced Research Computing (July 2022)
+
+# Footer
+footer_show_references: false
+# references_title: References on request (Override references text)
+
+# Build settings
+remote_theme: sproogen/resume-theme
+
+sass:
+  sass_dir: _sass
+  style: compressed
+
+plugins:
+ - jekyll-seo-tag
